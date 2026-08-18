@@ -9,7 +9,7 @@
         padding: 0.5rem;
         width: 20rem;
         height: 30rem;
-        box-shadow: 0.5rem 0.5rem .3rem .3rem #ff13f0
+        box-shadow: 0.5rem 0.5rem .3rem .3rem #1d015f
 
     }
 
@@ -27,7 +27,7 @@
 
         }
         button :hover {
-             background-color: #222b32;
+             background-color: #222;
              color:white
         }
         a {
